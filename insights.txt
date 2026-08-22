@@ -1,0 +1,12 @@
+## Key Insights
+
+**Survival:** 342 passengers survived, while 549 did not.
+**Gender:** Female passengers had a much higher survival rate than male passengers.
+**Passenger Class:** First-Class passengers had better survival rates than Second- and Third-Class passengers.
+**Age:** Most passengers were young to middle-aged adults.
+**Fare:** First-Class passengers generally paid higher fares.
+**Correlation:** Survival was positively related to fare and negatively related to passenger class.
+
+###  Short Summary
+
+The visualizations show that **gender and passenger class were the most noticeable factors associated with survival** in the Titanic dataset.
