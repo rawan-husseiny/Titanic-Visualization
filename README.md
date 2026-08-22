@@ -96,6 +96,7 @@ Interactive visualization using Plotly
 Building dashboards using Dash
 Understanding patterns and distributions in real-world datasets
 Presenting data-driven insights
+
 👩‍💻 Author
 
 Rawan Husseiny
